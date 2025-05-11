@@ -53,6 +53,7 @@ Replacing the player kill sound: `https://voxiom.io/package/d6d5be65465643ffbdfc
 
 # Notes
 * Do not include folder paths in the file name.
+* File extension is required.
 * File extension must not duplicate.
 * File must be in the correct format.
 * The swapper works for both `voxiom.io` and `historynotes.club` domains.
